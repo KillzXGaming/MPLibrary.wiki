@@ -24,4 +24,4 @@ This section is exactly the same as before but instead points to message entries
 
 ## Message Entry
 
-This points to a byte for Mp4 or for newer games a uint. Then followed by a string using UTF8 encoding, or shift jis if using Japanese. 
+This points to a byte (which is always 0x0B) for Mp4 or for newer games a uint. Then followed by a string using UTF8 encoding, or shift jis if using Japanese. 
